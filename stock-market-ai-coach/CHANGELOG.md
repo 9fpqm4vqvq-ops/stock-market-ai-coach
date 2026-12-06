@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 — 2026-12-06
+
+- Added `references/video-derived-skills.md` with reusable learning modules and knowledge checks based on the accessible source material.
+- Added explicit evidence labels distinguishing official lesson text, partial transcript excerpts, third-party summaries, creator companion playbooks, and metadata/description-only sources.
+- Updated the main skill with `VIDEO SKILLS` and `LEARN FROM VIDEO` commands.
+- Updated the video catalogue to record which sources were actually reviewed and which still require transcript access.
+- Did not store full copyrighted transcripts or claim that inaccessible videos were transcript-reviewed.
+
 ## 1.1.1 — 2026-12-06
 
 - Rewrote the README for a public GitHub repository with project overview, quick start, commands, curriculum, video catalogue, research methodology, risk boundaries, limitations, validation, contribution guidance, and licensing notice.
