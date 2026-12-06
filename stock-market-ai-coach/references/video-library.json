@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "library_name": "Stock Market AI Coach — YouTube Learning Library",
   "last_researched_date": "2026-12-06",
-  "research_note": "Seed catalogue assembled from the videos discussed in the conversation and verification checks performed on 2026-12-06. Metadata status is intentionally conservative. A record's presence does not imply endorsement or proof of profitability.",
+  "research_note": "Seed catalogue assembled from the videos discussed in the conversation and verification checks performed on 2026-12-06. Metadata status is intentionally conservative. A record's presence does not imply endorsement or proof of profitability. Content-access fields were updated on 2026-12-06 to distinguish partial transcript access, third-party summaries, creator companion material and official lesson-page text from full transcript review.",
   "records": [
     {
       "id": "yt-humbledtrader-daytrading-beginners-2026",
@@ -31,13 +31,13 @@
       "curriculum_status": "approved",
       "curriculum_order": 1,
       "verification_status": "verified",
-      "content_access": "metadata_and_description_verified; transcript_not_checked",
-      "content_summary_status": "metadata_only_pending_transcript",
+      "content_access": "video_description_and_chapters_reviewed; partial_third_party_transcript_excerpt_accessible; full_transcript_not_reviewed",
+      "content_summary_status": "partial_transcript_excerpt_and_description_reviewed",
       "metadata_evidence": [
         "https://www.youtube.com/watch?v=YGpiVS8BNLw"
       ],
       "last_verified_date": "2026-12-06",
-      "metadata_notes": "YouTube search metadata confirms exact title, Humbled Trader channel, and publication date. Description lists supply/demand, chart patterns, trendlines, platform layout, scanners and a discussion of the US PDT rule.",
+      "metadata_notes": "YouTube search metadata confirms exact title, Humbled Trader channel, and publication date. Description lists supply/demand, chart patterns, trendlines, platform layout, scanners and a discussion of the US PDT rule. A Glasp page exposed only the opening transcript excerpt; the full transcript was not accessible in this review. The reusable lesson is limited to topic orientation and the publisher's listed curriculum.",
       "risk_review": {
         "status": "pending_content_review",
         "flags": [
@@ -47,7 +47,11 @@
         ],
         "affiliate_or_promotion": "Description advertises tools/platforms and includes a discount code; inspect disclosures when studying."
       },
-      "teaching_use": "Start of beginner learning path. Use as an overview; do not rely on its historical US regulatory discussion without fresh official verification."
+      "teaching_use": "Start of beginner learning path. Use as an overview; do not rely on its historical US regulatory discussion without fresh official verification.",
+      "content_evidence": [
+        "https://www.youtube.com/watch?v=YGpiVS8BNLw",
+        "https://glasp.co/youtube/YGpiVS8BNLw"
+      ]
     },
     {
       "id": "yt-tradingfreaks-candlestick-course-part1",
@@ -157,13 +161,13 @@
       "curriculum_status": "approved",
       "curriculum_order": 4,
       "verification_status": "verified",
-      "content_access": "metadata_and_description_verified; transcript_not_checked",
-      "content_summary_status": "metadata_only_pending_transcript",
+      "content_access": "third_party_summary_and_QA_reviewed; raw_full_transcript_not_accessible",
+      "content_summary_status": "third_party_summary_reviewed_not_full_transcript",
       "metadata_evidence": [
         "https://www.youtube.com/watch?v=3-4cbg1k1p4"
       ],
       "last_verified_date": "2026-12-06",
-      "metadata_notes": "YouTube metadata confirms exact title, creator, date and description explaining borrowed shares, selling, and buying back to close. Description mentions broker/account minimum claims that must not be reused as current universal facts.",
+      "metadata_notes": "YouTube metadata confirms exact title, creator, date and description explaining borrowed shares, selling, and buying back to close. Description mentions broker/account minimum claims that must not be reused as current universal facts. A Glasp summary, key insights and Q&A were reviewed. They support a concise concept-level lesson, but do not constitute review of the raw full transcript.",
       "risk_review": {
         "status": "pending_content_review",
         "flags": [
@@ -173,7 +177,11 @@
         ],
         "affiliate_or_promotion": "Description contains course, broker and community promotions."
       },
-      "teaching_use": "Short-selling vocabulary and mechanics after the long-side basics. Cross-check every account or broker statement."
+      "teaching_use": "Short-selling vocabulary and mechanics after the long-side basics. Cross-check every account or broker statement.",
+      "content_evidence": [
+        "https://www.youtube.com/watch?v=3-4cbg1k1p4",
+        "https://glasp.co/youtube/3-4cbg1k1p4"
+      ]
     },
     {
       "id": "yt-tradingfreaks-one-trade-short-strategy-us",
@@ -252,13 +260,13 @@
       "curriculum_status": "advanced_only",
       "curriculum_order": 6,
       "verification_status": "verified",
-      "content_access": "metadata_and_description_verified; transcript_not_checked",
-      "content_summary_status": "metadata_only_pending_transcript",
+      "content_access": "video_description_and_chapters_reviewed; creator_companion_playbook_reviewed; full_video_transcript_not_accessible",
+      "content_summary_status": "creator_companion_playbook_reviewed_not_full_transcript",
       "metadata_evidence": [
         "https://www.youtube.com/watch?v=52ZsDmFHqyY"
       ],
       "last_verified_date": "2026-12-06",
-      "metadata_notes": "YouTube metadata confirms the exact title, Chart Fanatics channel, date and that Steven Dux is the guest. Description lists gap-up short, bounce short and first red day topics, with chapter timestamps.",
+      "metadata_notes": "YouTube metadata confirms the exact title, Chart Fanatics channel, date and that Steven Dux is the guest. Description lists gap-up short, bounce short and first red day topics, with chapter timestamps. The channel's companion Small-Cap Short Statistics playbook was also reviewed. This is creator-published companion material, not the full video transcript; module content is labelled accordingly.",
       "risk_review": {
         "status": "pending_content_review",
         "flags": [
@@ -269,7 +277,11 @@
         ],
         "affiliate_or_promotion": "Description includes paid tools, prop-firm offers and community promotions."
       },
-      "teaching_use": "Advanced case-study critique after the learner can identify survivorship bias, liquidity risk, halts, borrow costs and backtest overfitting. Not a beginner how-to."
+      "teaching_use": "Advanced case-study critique after the learner can identify survivorship bias, liquidity risk, halts, borrow costs and backtest overfitting. Not a beginner how-to.",
+      "content_evidence": [
+        "https://www.youtube.com/watch?v=52ZsDmFHqyY",
+        "https://www.chartfanatics.com/strategies/small-cap-short-statistics"
+      ]
     },
     {
       "id": "ibkr-campus-short-tws-lesson",
@@ -295,13 +307,13 @@
       "curriculum_status": "supplemental",
       "curriculum_order": 7,
       "verification_status": "verified",
-      "content_access": "official_lesson_page_verified; video_content_not_played",
-      "content_summary_status": "metadata_and_lesson_description_only",
+      "content_access": "official_lesson_page_full_text_reviewed; video_not_played",
+      "content_summary_status": "official_lesson_text_reviewed",
       "metadata_evidence": [
         "https://www.interactivebrokers.com/campus/trading-lessons/shorting-stocks-on-ibkrs-trader-workstation-tws/"
       ],
       "last_verified_date": "2026-12-06",
-      "metadata_notes": "Official IBKR Campus lesson page confirms title, 7:26 duration, advanced level, and scope: locate shortable shares and fee rates within TWS.",
+      "metadata_notes": "Official IBKR Campus lesson page confirms title, 7:26 duration, advanced level, and scope: locate shortable shares and fee rates within TWS. The full text on the official lesson page was reviewed, including explanations of shortable shares, fee rate, utilization, locate workflow and short-sale risk. The video player itself was not played.",
       "risk_review": {
         "status": "lesson_page_reviewed",
         "flags": [
@@ -311,7 +323,10 @@
         ],
         "affiliate_or_promotion": "Official broker educational material; platform-specific perspective."
       },
-      "teaching_use": "Optional after basic short mechanics; compare its workflow with the actual broker the learner uses. This is an official IBKR Campus video lesson, not a YouTube item."
+      "teaching_use": "Optional after basic short mechanics; compare its workflow with the actual broker the learner uses. This is an official IBKR Campus video lesson, not a YouTube item.",
+      "content_evidence": [
+        "https://www.interactivebrokers.com/campus/trading-lessons/shorting-stocks-on-ibkrs-trader-workstation-tws/"
+      ]
     },
     {
       "id": "yt-humbledtrader-short-video-unverified-link",
