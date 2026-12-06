@@ -79,11 +79,11 @@ If the learner misses a concept, give a short correction and a fresh example. Do
 For the initial seed library:
 
 - Beginner day-trading overview: terminology, market structure, order mechanics, chart context and source-date awareness.
-- Candlestick lesson: OHLC, candle body/wicks, patterns as descriptive observations, and requirement for context.
+- Candlestick lesson: video chapters plus the creator's linked companion article; assess OHLC, candle body/wicks, pattern/trend context, waiting for candle close, multi-timeframe confirmation, and the terminology caveat around inverted hammer/shooting star. Do not call this a transcript-derived quiz.
 - Short mechanics demo: borrowed shares, short-sale proceeds, buy-to-cover, borrow/locate availability and asymmetric price risk.
 - Beginner short overview: sell-borrow-buyback sequence; broker/account claims must be date-stamped and verified.
-- TradingFreaks short-strategy video: screening conditions, VWAP, position sizing, stop/target/partials; require transcript before exact rule questions.
-- Steven Dux/Chart Fanatics interview: gap-up short, bounce short, first red day as named case-study types; test low-float risk, sample selection, and performance claim verification.
+- TradingFreaks short-strategy video: use the creator's seven-step companion article as labelled written evidence for the 10% rise / 200,000 pre-market volume / tight-spread screen, VWAP close-below trigger, pre-defined risk, partial exits and 100-trade review suggestion. The original video transcript is still unavailable; do not quiz on missing parameters.
+- Steven Dux/Chart Fanatics interview: use video chapters, creator playbook and partial Arabic transcript-rendering excerpts as provisional evidence. Test gap-up short, bounce short and first-red-day concepts, but do not treat translated numerical criteria as verified rules or present the performance claims as audited.
 - IBKR lesson: platform-specific shortable-share and fee-rate fields; verify all current values with broker and instrument.
 
 Do not make quizzes on the unverified `oMnmTV5HF5Y` record.
