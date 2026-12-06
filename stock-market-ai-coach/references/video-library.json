@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "library_name": "Stock Market AI Coach — YouTube Learning Library",
   "last_researched_date": "2026-12-06",
-  "research_note": "Seed catalogue assembled from the videos discussed in the conversation and verification checks performed on 2026-12-06. Metadata status is intentionally conservative. A record's presence does not imply endorsement or proof of profitability. Content-access fields were updated on 2026-12-06 to distinguish partial transcript access, third-party summaries, creator companion material and official lesson-page text from full transcript review.",
+  "research_note": "Seed catalogue assembled from the videos discussed in the conversation and verification checks performed on 2026-12-06. Metadata status is intentionally conservative. A record's presence does not imply endorsement or proof of profitability. Content-access fields were updated on 2026-12-06 to distinguish partial transcript access, third-party summaries, creator companion material and official lesson-page text from full transcript review. On 2026-12-06, creator companion articles were reviewed for the TradingFreaks candle and one-trade-a-day videos. A third-party Arabic transcript rendering with indexed excerpts was found for the Chart Fanatics interview. The ClayTrader target-video transcript remains inaccessible; separate ClayTrader publications are listed only as supplementary sources.",
   "records": [
     {
       "id": "yt-humbledtrader-daytrading-beginners-2026",
@@ -79,13 +79,13 @@
       "curriculum_status": "supplemental",
       "curriculum_order": 2,
       "verification_status": "verified",
-      "content_access": "metadata_and_description_verified; transcript_not_checked",
-      "content_summary_status": "metadata_only_pending_transcript",
+      "content_access": "creator_companion_article_reviewed_and_video_chapters_verified; actual_video_transcript_not_accessible",
+      "content_summary_status": "creator_companion_article_reviewed_not_video_transcript",
       "metadata_evidence": [
         "https://www.youtube.com/watch?v=QAze3WIqid4"
       ],
       "last_verified_date": "2026-12-06",
-      "metadata_notes": "YouTube metadata confirms title, TradingFreaks channel, date and 19:58 duration. Description lists candle types, reversal vocabulary and example trades.",
+      "metadata_notes": "YouTube metadata confirms title, TradingFreaks channel, date and 19:58 duration. Description lists candle types, reversal vocabulary and example trades. The video description contains timestamps for hammer, inverted hammer, doji, bullish/bearish engulfing, trend reversals and examples. The creator's linked Trading Kerzen companion article was read. This improves the lesson content but is not the video's transcript; the article's inverted-hammer naming/context needs a terminology caution.",
       "risk_review": {
         "status": "pending_content_review",
         "flags": [
@@ -94,7 +94,11 @@
         ],
         "affiliate_or_promotion": "Description mentions a broker recommendation and training links."
       },
-      "teaching_use": "Supplement the basics module. Require chart exercises that include context, volume, liquidity and invalidation rather than isolated candle memorization."
+      "teaching_use": "Supplement the basics module. Require chart exercises that include context, volume, liquidity and invalidation rather than isolated candle memorization.",
+      "content_evidence": [
+        "https://www.youtube.com/watch?v=QAze3WIqid4",
+        "https://www.tradingfreaks.com/post/trading-kerzen-wichtigsten-kerzenmuster"
+      ]
     },
     {
       "id": "yt-claytrader-short-stock-demo",
@@ -119,13 +123,13 @@
       "curriculum_status": "approved",
       "curriculum_order": 3,
       "verification_status": "verified",
-      "content_access": "metadata_and_description_verified; transcript_not_checked",
+      "content_access": "canonical_video_metadata_and_description_only; target_video_transcript_not_accessible",
       "content_summary_status": "metadata_only_pending_transcript",
       "metadata_evidence": [
         "https://www.youtube.com/watch?v=9vEGbZQUrnQ"
       ],
       "last_verified_date": "2026-12-06",
-      "metadata_notes": "YouTube metadata confirms exact title, ClayTrader channel, date and description stating the creator demonstrates the numerical mechanics of a short position.",
+      "metadata_notes": "YouTube metadata confirms exact title, ClayTrader channel, date and description stating the creator demonstrates the numerical mechanics of a short position. The canonical video's transcript could not be retrieved. Separate ClayTrader articles/podcast transcripts provide supplementary education on share availability and locate costs, but must not be attributed to this 2020 video.",
       "risk_review": {
         "status": "pending_content_review",
         "flags": [
@@ -135,7 +139,24 @@
         ],
         "affiliate_or_promotion": "Description includes a paid training promotion."
       },
-      "teaching_use": "Use to understand transaction mechanics only; pair with current official short-sale rules, borrow costs and broker availability requirements."
+      "teaching_use": "Use to understand transaction mechanics only; pair with current official short-sale rules, borrow costs and broker availability requirements.",
+      "supplementary_learning_sources": [
+        {
+          "title": "The Stock Trade that Never Happened",
+          "url": "https://claytrader.com/blog/the-stock-trade-that-never-happened/",
+          "relationship": "Separate ClayTrader case study about a short setup where broker share availability prevented the trade; not the selected video's transcript."
+        },
+        {
+          "title": "Small Caps Suck. Micro-Futures Rock. Here's Why...",
+          "url": "https://claytrader.com/podcast/episode248/",
+          "relationship": "Separate ClayTrader podcast transcript discussing locates, borrowing costs and small-cap short-sale friction; not the selected video's transcript."
+        },
+        {
+          "title": "Pace Your Position Size! Here's Why...",
+          "url": "https://claytrader.com/podcast/episode293/",
+          "relationship": "Separate ClayTrader podcast transcript discussing locate fees and sunk-cost pressure; not the selected video's transcript."
+        }
+      ]
     },
     {
       "id": "yt-ricky-gutierrez-short-stock-beginner",
@@ -211,14 +232,14 @@
       "curriculum_status": "pending_content_review",
       "curriculum_order": 5,
       "verification_status": "partially_verified",
-      "content_access": "channel_listing_and_syndicated_metadata; direct_transcript_not_checked",
-      "content_summary_status": "metadata_only_pending_transcript",
+      "content_access": "creator_written_companion_article_reviewed; video_description_and_chapters_reviewed; original_video_transcript_not_accessible",
+      "content_summary_status": "creator_companion_article_reviewed_not_video_transcript",
       "metadata_evidence": [
         "https://www.youtube.com/watch?v=FLK8Iv9l1Ug",
         "https://www.youtube.com/@TradingFreaks"
       ],
       "last_verified_date": "2026-12-06",
-      "metadata_notes": "The TradingFreaks channel listing shows the title; a third-party mirror corroborates the video ID, October 17, 2026 date, 5:31 duration and description. Canonical YouTube page/transcript was not independently inspected in this check.",
+      "metadata_notes": "The TradingFreaks channel listing shows the title; a third-party mirror corroborates the video ID, October 17, 2026 date, 5:31 duration and description. Canonical YouTube page/transcript was not independently inspected in this check. The creator's linked seven-step article (updated 2026-10-18) was reviewed. It provides the screening, VWAP-close trigger, pre-defined stop/target/size, stop discipline, partial exits and 100-trade review guidance. The original video transcript itself remains inaccessible; several parameters remain undefined.",
       "risk_review": {
         "status": "pending_content_review",
         "flags": [
@@ -229,7 +250,11 @@
         ],
         "affiliate_or_promotion": "Description advertises a free training/workshop and linked tools; review disclosures."
       },
-      "teaching_use": "Intermediate worked example only after VWAP, liquidity, short-sale mechanics, risk sizing and market structure are taught. Do not extract a finished strategy without transcript review."
+      "teaching_use": "Intermediate worked example only after VWAP, liquidity, short-sale mechanics, risk sizing and market structure are taught. Do not extract a finished strategy without transcript review.",
+      "content_evidence": [
+        "https://www.youtube.com/watch?v=FLK8Iv9l1Ug",
+        "https://www.tradingfreaks.com/post/us-aktien-handeln-in-7-schritten"
+      ]
     },
     {
       "id": "yt-chartfanatics-steven-dux-short-setups",
@@ -260,13 +285,13 @@
       "curriculum_status": "advanced_only",
       "curriculum_order": 6,
       "verification_status": "verified",
-      "content_access": "video_description_and_chapters_reviewed; creator_companion_playbook_reviewed; full_video_transcript_not_accessible",
-      "content_summary_status": "creator_companion_playbook_reviewed_not_full_transcript",
+      "content_access": "video_description_and_chapters_reviewed; creator_companion_playbook_reviewed; third_party_arabic_transcript_rendering_with_indexed_excerpts; source_language_transcript_not_verified",
+      "content_summary_status": "partial_translated_transcript_excerpts_and_creator_playbook_reviewed",
       "metadata_evidence": [
         "https://www.youtube.com/watch?v=52ZsDmFHqyY"
       ],
       "last_verified_date": "2026-12-06",
-      "metadata_notes": "YouTube metadata confirms the exact title, Chart Fanatics channel, date and that Steven Dux is the guest. Description lists gap-up short, bounce short and first red day topics, with chapter timestamps. The channel's companion Small-Cap Short Statistics playbook was also reviewed. This is creator-published companion material, not the full video transcript; module content is labelled accordingly.",
+      "metadata_notes": "YouTube metadata confirms the exact title, Chart Fanatics channel, date and that Steven Dux is the guest. Description lists gap-up short, bounce short and first red day topics, with chapter timestamps. The channel's companion Small-Cap Short Statistics playbook was also reviewed. This is creator-published companion material, not the full video transcript; module content is labelled accordingly. A SozAI transcript page was found (67:43 / approximately 8,394 words, indexed as Arabic). Search-indexed excerpts were reviewed, including discussions of market-cap/float/volume selection, the three short setup families and first-red-day criteria. The source video is English; translation/transcription fidelity was not verified against the original audio, so exact numerical criteria remain provisional.",
       "risk_review": {
         "status": "pending_content_review",
         "flags": [
@@ -280,6 +305,7 @@
       "teaching_use": "Advanced case-study critique after the learner can identify survivorship bias, liquidity risk, halts, borrow costs and backtest overfitting. Not a beginner how-to.",
       "content_evidence": [
         "https://www.youtube.com/watch?v=52ZsDmFHqyY",
+        "https://sozai.app/transcript/one-trading-strategy-video/",
         "https://www.chartfanatics.com/strategies/small-cap-short-statistics"
       ]
     },
