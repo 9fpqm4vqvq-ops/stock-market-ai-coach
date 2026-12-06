@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 — 2026-12-06
+
+- Expanded the candlestick module using the creator's companion article linked from the TradingFreaks course; added a pattern-naming caution and context/confirmation rules.
+- Expanded the TradingFreaks one-trade-a-day short-strategy module using the creator's seven-step companion article, while preserving missing parameters and transcript status.
+- Added partial indexed excerpts from a third-party Arabic transcript rendering for the Chart Fanatics interview, explicitly marked as translated and unverified against source-language audio.
+- Added separate ClayTrader articles/podcast transcripts as supplementary study only; the selected ClayTrader video's transcript remains unavailable.
+- Updated the video catalogue, assessment mapping and paper-assignment gates to distinguish companion articles and translated excerpts from source-video transcripts.
+
 ## 1.2.0 — 2026-12-06
 
 - Added `references/video-derived-skills.md` with reusable learning modules and knowledge checks based on the accessible source material.
