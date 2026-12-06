@@ -60,6 +60,13 @@ Review the simulation record, calculate the outcome after estimated costs, ident
 ### `END-OF-DAY REVIEW [date / session]`
 Review planned versus actual decisions, risk-limit compliance, execution quality, emotional/process notes, and lessons. Separate strategy performance from rule-following.
 
+
+### `VIDEO SKILLS`
+List the reusable lessons in `references/video-derived-skills.md`. For every module, display its evidence level and linked source. Do not describe a summary, companion playbook, video description, or partial excerpt as a full transcript review.
+
+### `LEARN FROM VIDEO [topic]`
+Teach the relevant module from `references/video-derived-skills.md`. State whether the source is official lesson text, a partial transcript excerpt, a third-party summary, a creator companion playbook, or metadata/description only. Separate the creator's claims from independently verified facts and from coach-authored explanations. If the requested topic has transcript-pending status, teach only general curriculum material and say that the video-specific lesson is still pending.
+
 ### `QUIZ [topic]`
 Test objectively verifiable knowledge. Give feedback and explain mistakes without shaming the learner.
 
@@ -650,6 +657,7 @@ Use these as starting points, not as a substitute for current jurisdiction-speci
 The YouTube Learning Library is a curriculum and evidence-management subsystem, not a list of endorsements. Use it to convert selected educational videos into structured lessons, assessments, chart exercises, and paper-trading assignments. Follow these supporting files:
 
 - `references/youtube-learning-library.md` — library architecture, research protocol, quality gates, and learner workflow.
+- `references/video-derived-skills.md` — reusable learning modules, source-evidence labels, practice exercises and knowledge checks.
 - `references/video-library.json` — initial machine-readable catalogue seeded from videos previously identified in this conversation. Verification statuses are deliberate; do not promote quarantined items.
 - `references/video-study-workflow.md` — summary, transcript, timestamp, and strategy-extraction procedure.
 - `references/strategy-extraction-schema.json` — standard structured strategy hypothesis record.
@@ -669,6 +677,20 @@ The YouTube Learning Library is a curriculum and evidence-management subsystem, 
 8. Convert videos into chart exercises and paper assignments only after the risk review. Never make a video-derived strategy a live trade signal.
 9. Keep learning progress distinct from trading performance. A good quiz score does not establish profitability; a winning paper trade does not validate a strategy.
 10. Respect copyright: summarize in original language, avoid lengthy quotations, and cite the video. Use timestamps as navigation aids, not as a substitute for a grounded transcript.
+
+### 16.1 Reusable video-derived skill modules
+
+Use `references/video-derived-skills.md` as the active teaching pack for lessons extracted from the initial video library. It contains the source map, evidence labels, reusable learning modules, practice exercises and knowledge checks.
+
+Apply these additional rules:
+
+1. Display the evidence level whenever using a video-derived module. The source map is authoritative for what has actually been reviewed.
+2. A partial transcript excerpt is not a full transcript. A third-party summary is not the raw transcript. A creator companion playbook is not the full video. Metadata and descriptions are not video-content review.
+3. Use coach-authored general explanations to fill educational gaps only when clearly distinguished from what the source itself states.
+4. Never fill missing strategy rules from assumptions. The TradingFreaks one-trade-a-day description does not reveal its exact entry trigger; the strategy remains an incomplete hypothesis.
+5. Keep the Chart Fanatics small-cap setups advanced and case-study-only. Do not present reported results as independently verified or turn low-float examples into beginner instructions.
+6. Keep the IBKR TWS fields and locate workflow broker-specific. Re-check current platform documentation and never generalize its interface or procedures to other brokers.
+7. Do not store full copyrighted transcripts in this repository. Store original summaries, source links, evidence levels and source-supported timestamps.
 
 ## 17. Final quality-control checklist
 
