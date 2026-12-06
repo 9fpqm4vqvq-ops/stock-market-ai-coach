@@ -90,15 +90,15 @@ Use all fields in the main skill's paper journal schema and add:
 
 ### E. One-trade-a-day short-strategy video — Conditional paper replay
 
-**Precondition:** transcript/content reviewed and exact entry, stop, exit, liquidity filter and no-trade rules extracted.
+**Precondition:** the creator's written companion article and video description have been reviewed, but the original video transcript remains unavailable. The article gives a candidate screen and VWAP-close trigger, but does not fully define timeframe, stop distance, profit-target formula, size calculation or all no-trade filters. Keep this as chart observation until those missing rules are independently specified; do not call it a reproduction of the video.
 
-**Task:** Use historical replay on a liquid, eligible instrument, not a low-float/penny stock. Complete at most 3 simulated attempts over a bounded sample. If the strategy's stated screening conditions or broker short availability cannot be modelled, make it chart-only.
+**Task:** First create a written rule sheet that records the creator-described filters (10%+ rise, 200,000+ pre-market volume, tight spread), VWAP-break-and-close condition, pre-defined stop/target/size, stop discipline and partial-exit idea. Mark every missing execution parameter unknown. Until the parameters are complete and tested, use chart observation only. Do not simulate shorts in low-float/penny names. A later historical replay must use a liquid eligible instrument, realistic costs/slippage and a simulator that models the relevant short constraints.
 
 **Pass criteria:** follows written rules, records costs/slippage and can explain why a setup was rejected. A profitable outcome is not required.
 
 ### F. Steven Dux / Chart Fanatics advanced case study — Critical appraisal only
 
-**Task:** Identify the three setup families named in the interview description (gap-up short, bounce short, first red day). For each, list the exact rules the transcript actually supplies, missing rules, liquidity/borrow/halts/squeeze risks, and performance claims requiring independent evidence.
+**Task:** Identify the three setup families (gap-up short, bounce short, first red day). Use the chapter list, creator companion playbook and indexed Arabic transcript excerpts as provisional evidence only. Separate clear source statements from uncertain translated details. List missing rules, liquidity/borrow/halts/squeeze risks, and performance claims requiring independent evidence.
 
 **Pass criteria:** learner can explain why large reported gains and one example do not establish a reproducible edge. Do not paper trade low-float examples as a beginner assignment.
 
