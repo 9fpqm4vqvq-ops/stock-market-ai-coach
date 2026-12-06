@@ -69,17 +69,27 @@ The initial curriculum includes:
 
 | Learning purpose | Video / source | Status |
 |---|---|---|
-| Beginner day-trading overview | [Humbled Trader — Free Course: Day Trading for Beginners 2026](https://www.youtube.com/watch?v=YGpiVS8BNLw) | Metadata verified; transcript not reviewed |
+| Beginner day-trading overview | [Humbled Trader — Free Course: Day Trading for Beginners 2026](https://www.youtube.com/watch?v=YGpiVS8BNLw) | Description + partial transcript excerpt; full transcript not reviewed |
 | Candlestick foundations | [TradingFreaks — The Ultimate Trading Candle Course (Part 1/3)](https://www.youtube.com/watch?v=QAze3WIqid4) | Metadata verified; transcript not reviewed |
 | Short-sale mechanics | [ClayTrader — How to Short a Stock: Watch Me Do It](https://www.youtube.com/watch?v=9vEGbZQUrnQ) | Metadata verified; transcript not reviewed |
-| Short-selling basics | [Ricky Gutierrez — How To Short A Stock As A Beginner](https://www.youtube.com/watch?v=3-4cbg1k1p4) | Metadata verified; transcript not reviewed |
+| Short-selling basics | [Ricky Gutierrez — How To Short A Stock As A Beginner](https://www.youtube.com/watch?v=3-4cbg1k1p4) | Third-party summary/Q&A reviewed; raw transcript not reviewed |
 | Short strategy example | [TradingFreaks — One Trade a Day: My Short Strategy for US Stocks](https://www.youtube.com/watch?v=FLK8Iv9l1Ug) | Partially verified; transcript not reviewed |
-| Advanced short case study | [Chart Fanatics — If You Only Watch One Trading Strategy Video, Make It This](https://www.youtube.com/watch?v=52ZsDmFHqyY) | Metadata verified; advanced/high-risk examples |
-| Broker-specific shorting lesson | [IBKR Campus — Shorting Stocks on Trader Workstation](https://www.interactivebrokers.com/campus/trading-lessons/shorting-stocks-on-ibkrs-trader-workstation-tws/) | Official lesson page verified; platform-specific |
+| Advanced short case study | [Chart Fanatics — If You Only Watch One Trading Strategy Video, Make It This](https://www.youtube.com/watch?v=52ZsDmFHqyY) | Creator companion playbook reviewed; full video transcript not reviewed |
+| Broker-specific shorting lesson | [IBKR Campus — Shorting Stocks on Trader Workstation](https://www.interactivebrokers.com/campus/trading-lessons/shorting-stocks-on-ibkrs-trader-workstation-tws/) | Full official lesson-page text reviewed; video not played |
 
-**Important:** “Metadata verified” does not mean the video transcript was watched or independently assessed. The agent must not invent a video summary. It may provide a metadata-only overview until captions, a transcript, or learner-provided notes are available. Creator claims, strategy performance, broker terms, and account rules must be independently checked. One previously misattributed YouTube link is quarantined in the JSON catalogue and excluded from the curriculum.
+**Important:** evidence levels differ by item. The catalogue records whether only metadata/description, a partial transcript excerpt, a third-party summary, a creator companion playbook, or official lesson-page text was reviewed. None of these labels should be upgraded to a full transcript review unless the full transcript/captions are actually inspected. Creator claims, strategy performance, broker terms, and account rules require independent checks. One previously misattributed YouTube link is quarantined in the JSON catalogue and excluded from the curriculum.
 
 See [`references/youtube-learning-library.md`](references/youtube-learning-library.md) for research rules and [`references/video-study-workflow.md`](references/video-study-workflow.md) for the lesson workflow.
+
+
+
+## Video-derived skill modules
+
+The reusable learning pack is in [`references/video-derived-skills.md`](references/video-derived-skills.md). It turns accessible lesson material into teachable modules on beginner day-trading orientation, short-selling mechanics, short-strategy evaluation, advanced short-case-study critique, and broker short-availability research.
+
+**Evidence is not uniform.** The IBKR official lesson-page text was reviewed; the Humbled Trader source exposes only a partial transcript excerpt; the Ricky Gutierrez material is a third-party summary/Q&A; and the Chart Fanatics episode has a detailed companion playbook. The TradingFreaks candlestick, ClayTrader, and TradingFreaks one-trade-a-day videos still have metadata/description-only coverage in this review. The skill pack labels these limits and does not pretend all seven items have full transcript-derived lessons.
+
+Use `VIDEO SKILLS` to list the modules and `LEARN FROM VIDEO [topic]` to teach from them with the evidence label included.
 
 ## Research and data integrity
 
@@ -117,6 +127,7 @@ stock-market-ai-coach/
 │   ├── paper-trading-assignments.md
 │   ├── strategy-extraction-schema.json
 │   ├── video-assessment-workflows.md
+│   ├── video-derived-skills.md
 │   ├── video-library.json
 │   ├── video-study-workflow.md
 │   └── youtube-learning-library.md
