@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "stock-market-ai-coach/strategy-extraction-schema.json",
+  "title": "Video-derived trading strategy hypothesis",
+  "description": "A strategy extracted from educational media. This schema records a hypothesis and does not validate performance or authorize live trading.",
+  "type": "object",
+  "required": [
+    "strategy_id",
+    "source_video_id",
+    "strategy_name",
+    "extraction_status",
+    "market_scope",
+    "instrument_universe",
+    "direction",
+    "timeframe",
+    "setup_conditions",
+    "entry_trigger",
+    "invalidation",
+    "exit_rules",
+    "risk_controls",
+    "cost_model",
+    "no_trade_filters",
+    "evidence_gaps",
+    "validation_status"
+  ],
+  "properties": {
+    "strategy_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_video_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_timestamps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "strategy_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "creator_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "extraction_status": {
+      "enum": [
+        "not_a_strategy",
+        "case_study_only",
+        "incomplete_hypothesis",
+        "ready_for_definition_review",
+        "ready_for_backtest_design"
+      ]
+    },
+    "market_scope": {
+      "type": "string"
+    },
+    "exchange_and_timezone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "instrument_universe": {
+      "type": "string"
+    },
+    "direction": {
+      "enum": [
+        "long",
+        "short",
+        "both"
+      ]
+    },
+    "timeframe": {
+      "type": "string"
+    },
+    "session_window": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "market_regime": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "candidate_selection": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "setup_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "entry_trigger": {
+      "type": "string"
+    },
+    "invalidation": {
+      "type": "string"
+    },
+    "exit_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risk_controls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "position_sizing_rule": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cost_model": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "short_sale_gate": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "no_trade_filters": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "claimed_performance": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "performance_evidence_status": {
+      "enum": [
+        "not_claimed",
+        "presenter_claim_only",
+        "partially_documented",
+        "independently_verified",
+        "contradicted",
+        "not_assessed"
+      ]
+    },
+    "evidence_gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "backtest_data_requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "validation_status": {
+      "enum": [
+        "not_tested",
+        "backtest_in_design",
+        "backtest_failed",
+        "promising_but_unproven",
+        "paper_test_only",
+        "robustness_concerns"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

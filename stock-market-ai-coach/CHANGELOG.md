@@ -1,0 +1,20 @@
+# Changelog
+
+## 1.1.1 — 2026-12-06
+
+- Rewrote the README for a public GitHub repository with project overview, quick start, commands, curriculum, video catalogue, research methodology, risk boundaries, limitations, validation, contribution guidance, and licensing notice.
+- Added `GITHUB_DESCRIPTION.txt` with a ready-to-use repository description.
+- Clarified that metadata verification is not transcript/content review and that public visibility does not grant reuse rights without a license.
+
+## 1.1.0 — 2026-12-06
+
+- Added YouTube Learning Library commands to the main skill.
+- Added a machine-readable initial video catalogue with verification and quarantine states.
+- Added transcript-grounded study, summary and strategy-extraction procedures.
+- Added structured strategy hypothesis schema.
+- Added video quizzes, chart exercises, and scoring rubric.
+- Added video-linked paper assignments with short-sale permission checks and simulator limitations.
+- Added README and a zero-dependency catalogue validator.
+- Corrected the Steven Dux/Chart Fanatics video's exact title.
+- Marked the TradingFreaks short-strategy video as partially verified because its metadata was corroborated by channel/syndicated listings but the canonical video transcript was not inspected.
+- Quarantined video ID `oMnmTV5HF5Y` because the earlier Humbled Trader attribution could not be confirmed.

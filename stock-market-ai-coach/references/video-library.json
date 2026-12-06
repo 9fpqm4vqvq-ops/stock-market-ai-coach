@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0.0",
+  "library_name": "Stock Market AI Coach — YouTube Learning Library",
+  "last_researched_date": "2026-12-06",
+  "research_note": "Seed catalogue assembled from the videos discussed in the conversation and verification checks performed on 2026-12-06. Metadata status is intentionally conservative. A record's presence does not imply endorsement or proof of profitability.",
+  "records": [
+    {
+      "id": "yt-humbledtrader-daytrading-beginners-2026",
+      "platform": "youtube",
+      "video_id": "YGpiVS8BNLw",
+      "url": "https://www.youtube.com/watch?v=YGpiVS8BNLw",
+      "title": "Free Course - Day Trading for Beginners 2026",
+      "creator": "Humbled Trader",
+      "channel": "Humbled Trader",
+      "published_date": "2026-01-11",
+      "duration_seconds": null,
+      "language": "en",
+      "level": "beginner",
+      "topics": [
+        "day-trading-basics",
+        "technical-analysis",
+        "support-resistance",
+        "trends",
+        "breakouts",
+        "platforms",
+        "screeners",
+        "paper-trading"
+      ],
+      "direction": "both",
+      "market_scope": "US-focused examples; concepts can be generalized only after local verification",
+      "curriculum_status": "approved",
+      "curriculum_order": 1,
+      "verification_status": "verified",
+      "content_access": "metadata_and_description_verified; transcript_not_checked",
+      "content_summary_status": "metadata_only_pending_transcript",
+      "metadata_evidence": [
+        "https://www.youtube.com/watch?v=YGpiVS8BNLw"
+      ],
+      "last_verified_date": "2026-12-06",
+      "metadata_notes": "YouTube search metadata confirms exact title, Humbled Trader channel, and publication date. Description lists supply/demand, chart patterns, trendlines, platform layout, scanners and a discussion of the US PDT rule.",
+      "risk_review": {
+        "status": "pending_content_review",
+        "flags": [
+          "US-specific regulatory material must be rechecked against current official rules",
+          "Description includes broker/platform links and promotional material",
+          "Video predates the June 2026 US intraday-margin rule change"
+        ],
+        "affiliate_or_promotion": "Description advertises tools/platforms and includes a discount code; inspect disclosures when studying."
+      },
+      "teaching_use": "Start of beginner learning path. Use as an overview; do not rely on its historical US regulatory discussion without fresh official verification."
+    },
+    {
+      "id": "yt-tradingfreaks-candlestick-course-part1",
+      "platform": "youtube",
+      "video_id": "QAze3WIqid4",
+      "url": "https://www.youtube.com/watch?v=QAze3WIqid4",
+      "title": "The Ultimate Trading Candle Course | Learn Trading for Beginners (Part 1/3)",
+      "creator": "TradingFreaks",
+      "channel": "TradingFreaks",
+      "published_date": "2023-06-18",
+      "duration_seconds": 1198,
+      "language": "en / multilingual channel context; video language should be confirmed from captions before use",
+      "level": "beginner",
+      "topics": [
+        "candlesticks",
+        "OHLC",
+        "hammer",
+        "inverted-hammer",
+        "doji",
+        "engulfing",
+        "trend-reversal-vocabulary"
+      ],
+      "direction": "both",
+      "market_scope": "general charting examples; instrument market must be verified from the video",
+      "curriculum_status": "supplemental",
+      "curriculum_order": 2,
+      "verification_status": "verified",
+      "content_access": "metadata_and_description_verified; transcript_not_checked",
+      "content_summary_status": "metadata_only_pending_transcript",
+      "metadata_evidence": [
+        "https://www.youtube.com/watch?v=QAze3WIqid4"
+      ],
+      "last_verified_date": "2026-12-06",
+      "metadata_notes": "YouTube metadata confirms title, TradingFreaks channel, date and 19:58 duration. Description lists candle types, reversal vocabulary and example trades.",
+      "risk_review": {
+        "status": "pending_content_review",
+        "flags": [
+          "Candlestick labels are descriptive patterns, not stand-alone predictive signals",
+          "Description includes a broker recommendation; review conflicts and market scope"
+        ],
+        "affiliate_or_promotion": "Description mentions a broker recommendation and training links."
+      },
+      "teaching_use": "Supplement the basics module. Require chart exercises that include context, volume, liquidity and invalidation rather than isolated candle memorization."
+    },
+    {
+      "id": "yt-claytrader-short-stock-demo",
+      "platform": "youtube",
+      "video_id": "9vEGbZQUrnQ",
+      "url": "https://www.youtube.com/watch?v=9vEGbZQUrnQ",
+      "title": "How to Short a Stock - Watch Me Do It! (Day Trading For Beginners)",
+      "creator": "ClayTrader",
+      "channel": "ClayTrader",
+      "published_date": "2020-03-18",
+      "duration_seconds": null,
+      "language": "en",
+      "level": "beginner",
+      "topics": [
+        "short-sale-mechanics",
+        "short-position",
+        "order-ticket",
+        "covering-a-short"
+      ],
+      "direction": "short",
+      "market_scope": "platform/broker examples may be US-specific; verify before generalizing",
+      "curriculum_status": "approved",
+      "curriculum_order": 3,
+      "verification_status": "verified",
+      "content_access": "metadata_and_description_verified; transcript_not_checked",
+      "content_summary_status": "metadata_only_pending_transcript",
+      "metadata_evidence": [
+        "https://www.youtube.com/watch?v=9vEGbZQUrnQ"
+      ],
+      "last_verified_date": "2026-12-06",
+      "metadata_notes": "YouTube metadata confirms exact title, ClayTrader channel, date and description stating the creator demonstrates the numerical mechanics of a short position.",
+      "risk_review": {
+        "status": "pending_content_review",
+        "flags": [
+          "Short-selling loss can be theoretically unlimited as price rises",
+          "Broker and account rules may have changed since 2020",
+          "Description promotes paid training"
+        ],
+        "affiliate_or_promotion": "Description includes a paid training promotion."
+      },
+      "teaching_use": "Use to understand transaction mechanics only; pair with current official short-sale rules, borrow costs and broker availability requirements."
+    },
+    {
+      "id": "yt-ricky-gutierrez-short-stock-beginner",
+      "platform": "youtube",
+      "video_id": "3-4cbg1k1p4",
+      "url": "https://www.youtube.com/watch?v=3-4cbg1k1p4",
+      "title": "How To Short A Stock As A Beginner (Step-By-Step)",
+      "creator": "Ricky Gutierrez",
+      "channel": "Ricky Gutierrez",
+      "published_date": "2021-11-23",
+      "duration_seconds": null,
+      "language": "en",
+      "level": "beginner",
+      "topics": [
+        "short-sale-mechanics",
+        "short-selling-basics",
+        "borrowed-shares",
+        "buy-to-cover",
+        "risk"
+      ],
+      "direction": "short",
+      "market_scope": "US-focused platform/account context; verify jurisdiction and broker conditions",
+      "curriculum_status": "approved",
+      "curriculum_order": 4,
+      "verification_status": "verified",
+      "content_access": "metadata_and_description_verified; transcript_not_checked",
+      "content_summary_status": "metadata_only_pending_transcript",
+      "metadata_evidence": [
+        "https://www.youtube.com/watch?v=3-4cbg1k1p4"
+      ],
+      "last_verified_date": "2026-12-06",
+      "metadata_notes": "YouTube metadata confirms exact title, creator, date and description explaining borrowed shares, selling, and buying back to close. Description mentions broker/account minimum claims that must not be reused as current universal facts.",
+      "risk_review": {
+        "status": "pending_content_review",
+        "flags": [
+          "Any stated account minimums or margin requirements are date- and broker-specific",
+          "Short-sale risks and borrow restrictions require independent verification",
+          "Description promotes a trading group/course and broker platform"
+        ],
+        "affiliate_or_promotion": "Description contains course, broker and community promotions."
+      },
+      "teaching_use": "Short-selling vocabulary and mechanics after the long-side basics. Cross-check every account or broker statement."
+    },
+    {
+      "id": "yt-tradingfreaks-one-trade-short-strategy-us",
+      "platform": "youtube",
+      "video_id": "FLK8Iv9l1Ug",
+      "url": "https://www.youtube.com/watch?v=FLK8Iv9l1Ug",
+      "title": "One Trade a Day: My Short Strategy for US Stocks",
+      "creator": "TradingFreaks",
+      "channel": "TradingFreaks",
+      "published_date": "2026-10-17",
+      "duration_seconds": 331,
+      "language": "de (English title/metadata translation may be available; confirm subtitles)",
+      "level": "intermediate",
+      "topics": [
+        "short-strategy",
+        "stock-screening",
+        "momentum",
+        "VWAP",
+        "stop-loss",
+        "profit-target",
+        "partial-exits",
+        "position-sizing",
+        "trade-review"
+      ],
+      "direction": "short",
+      "market_scope": "US stocks",
+      "curriculum_status": "pending_content_review",
+      "curriculum_order": 5,
+      "verification_status": "partially_verified",
+      "content_access": "channel_listing_and_syndicated_metadata; direct_transcript_not_checked",
+      "content_summary_status": "metadata_only_pending_transcript",
+      "metadata_evidence": [
+        "https://www.youtube.com/watch?v=FLK8Iv9l1Ug",
+        "https://www.youtube.com/@TradingFreaks"
+      ],
+      "last_verified_date": "2026-12-06",
+      "metadata_notes": "The TradingFreaks channel listing shows the title; a third-party mirror corroborates the video ID, October 17, 2026 date, 5:31 duration and description. Canonical YouTube page/transcript was not independently inspected in this check.",
+      "risk_review": {
+        "status": "pending_content_review",
+        "flags": [
+          "US-specific strategy and scanner criteria must not be generalized to all markets",
+          "A 10% gap/price-move filter is a screening condition, not evidence of an edge",
+          "Borrow availability, spread, halts, squeeze risk and event catalysts require review",
+          "Creator describes their own method; claimed performance must be tested independently"
+        ],
+        "affiliate_or_promotion": "Description advertises a free training/workshop and linked tools; review disclosures."
+      },
+      "teaching_use": "Intermediate worked example only after VWAP, liquidity, short-sale mechanics, risk sizing and market structure are taught. Do not extract a finished strategy without transcript review."
+    },
+    {
+      "id": "yt-chartfanatics-steven-dux-short-setups",
+      "platform": "youtube",
+      "video_id": "52ZsDmFHqyY",
+      "url": "https://www.youtube.com/watch?v=52ZsDmFHqyY",
+      "title": "If You Only Watch One Trading Strategy Video, Make It This",
+      "creator": "Chart Fanatics",
+      "channel": "Chart Fanatics",
+      "featured_guest": "Steven Dux",
+      "published_date": "2026-06-21",
+      "duration_seconds": null,
+      "language": "en",
+      "level": "advanced",
+      "topics": [
+        "gap-up-short",
+        "bounce-short",
+        "first-red-day",
+        "float",
+        "volume",
+        "market-cap-filters",
+        "short-entry",
+        "risk-management",
+        "trading-psychology"
+      ],
+      "direction": "short",
+      "market_scope": "US low-float stock examples; high-risk and not a beginner instrument universe",
+      "curriculum_status": "advanced_only",
+      "curriculum_order": 6,
+      "verification_status": "verified",
+      "content_access": "metadata_and_description_verified; transcript_not_checked",
+      "content_summary_status": "metadata_only_pending_transcript",
+      "metadata_evidence": [
+        "https://www.youtube.com/watch?v=52ZsDmFHqyY"
+      ],
+      "last_verified_date": "2026-12-06",
+      "metadata_notes": "YouTube metadata confirms the exact title, Chart Fanatics channel, date and that Steven Dux is the guest. Description lists gap-up short, bounce short and first red day topics, with chapter timestamps.",
+      "risk_review": {
+        "status": "pending_content_review",
+        "flags": [
+          "Advanced case studies and low-float examples may involve substantial liquidity, squeeze, halt and borrow risks",
+          "Large personal profit claims are self-reported in the description and not independently verified",
+          "Many parameters may be discretionary or overfit",
+          "Do not copy microcap/low-float selection filters into beginner paper assignments"
+        ],
+        "affiliate_or_promotion": "Description includes paid tools, prop-firm offers and community promotions."
+      },
+      "teaching_use": "Advanced case-study critique after the learner can identify survivorship bias, liquidity risk, halts, borrow costs and backtest overfitting. Not a beginner how-to."
+    },
+    {
+      "id": "ibkr-campus-short-tws-lesson",
+      "platform": "ibkr-campus",
+      "video_id": "ibkr-short-tws-lesson-1",
+      "url": "https://www.interactivebrokers.com/campus/trading-lessons/shorting-stocks-on-ibkrs-trader-workstation-tws/",
+      "title": "Shorting Stocks on IBKR’s Trader Workstation (TWS)",
+      "creator": "Interactive Brokers Campus",
+      "channel": "IBKR Campus",
+      "published_date": null,
+      "duration_seconds": 446,
+      "language": "en",
+      "level": "advanced",
+      "topics": [
+        "shortable-shares",
+        "borrow-fee",
+        "utilization",
+        "locate",
+        "TWS-platform"
+      ],
+      "direction": "short",
+      "market_scope": "IBKR platform-specific; examples primarily about IBKR stock-loan fields",
+      "curriculum_status": "supplemental",
+      "curriculum_order": 7,
+      "verification_status": "verified",
+      "content_access": "official_lesson_page_verified; video_content_not_played",
+      "content_summary_status": "metadata_and_lesson_description_only",
+      "metadata_evidence": [
+        "https://www.interactivebrokers.com/campus/trading-lessons/shorting-stocks-on-ibkrs-trader-workstation-tws/"
+      ],
+      "last_verified_date": "2026-12-06",
+      "metadata_notes": "Official IBKR Campus lesson page confirms title, 7:26 duration, advanced level, and scope: locate shortable shares and fee rates within TWS.",
+      "risk_review": {
+        "status": "lesson_page_reviewed",
+        "flags": [
+          "Platform-specific; not transferable to other brokers without verification",
+          "Availability and borrow fee fields can change intraday",
+          "Shorting remains high risk"
+        ],
+        "affiliate_or_promotion": "Official broker educational material; platform-specific perspective."
+      },
+      "teaching_use": "Optional after basic short mechanics; compare its workflow with the actual broker the learner uses. This is an official IBKR Campus video lesson, not a YouTube item."
+    },
+    {
+      "id": "yt-humbledtrader-short-video-unverified-link",
+      "platform": "youtube",
+      "video_id": "oMnmTV5HF5Y",
+      "url": "https://www.youtube.com/watch?v=oMnmTV5HF5Y",
+      "title": "Unconfirmed — previously described as ‘How to Short Stocks? Short Selling for Beginners’",
+      "creator": "Unconfirmed; previously attributed to Humbled Trader but not verified",
+      "channel": "Unconfirmed",
+      "published_date": null,
+      "duration_seconds": null,
+      "language": "unknown",
+      "level": "unknown",
+      "topics": [
+        "short-selling-possibly"
+      ],
+      "direction": "short",
+      "market_scope": "unknown",
+      "curriculum_status": "excluded",
+      "curriculum_order": null,
+      "verification_status": "quarantined",
+      "content_access": "canonical_video_identity_not_confirmed",
+      "content_summary_status": "do_not_summarize",
+      "metadata_evidence": [
+        "https://www.youtube.com/watch?v=oMnmTV5HF5Y"
+      ],
+      "last_verified_date": "2026-12-06",
+      "metadata_notes": "The earlier answer attributed this ID to Humbled Trader and a specific title/date, but a direct canonical YouTube result could not confirm those details. Search found an unrelated older blog reference to this ID in a short-selling link list, which is insufficient to identify the video. Keep quarantined until the canonical page and channel are verified.",
+      "risk_review": {
+        "status": "not_assessed",
+        "flags": [
+          "Unknown title/channel/date/content; do not teach from this record"
+        ],
+        "affiliate_or_promotion": "Unknown."
+      },
+      "teaching_use": "Never recommend, summarize, quiz or extract a strategy from this record until directly verified."
+    }
+  ]
+}
